@@ -1,0 +1,7 @@
+dataset/road_accident.csv
+
+output/cleaned_dataset.csv
+output/encoded_dataset.csv
+output/standardized_dataset.csv
+
+.ipynb_checkpoints/
